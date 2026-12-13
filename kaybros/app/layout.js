@@ -104,7 +104,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       <head>
         <meta name="theme-color" content="#f7f6f1" />
         <link rel="icon" href="/favicon.ico" sizes="any" />

@@ -1,9 +1,11 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const pathname = usePathname()
   const close = () => { setMenuOpen(false); document.body.classList.remove('menu-open') }
 
   return (
@@ -25,6 +27,13 @@ export default function Navbar() {
           <Link href="/geotechnical-mining" onClick={close}>Geotechnical &amp; Mining</Link>
           <Link href="/projects" onClick={close}>Projects</Link>
           <Link href="/about" onClick={close}>About</Link>
+          <Link
+            href="/company-profile"
+            className={pathname === '/company-profile' ? 'active' : undefined}
+            onClick={close}
+          >
+            Company Profile
+          </Link>
           <Link href="/contact" className="nav-cta" onClick={close}>Start a project <span>↗</span></Link>
         </nav>
       </div>

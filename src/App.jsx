@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { Link, NavLink, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
 import GeotechnicalMining from "./pages/GeotechnicalMining";
+import CompanyProfile from "./components/CompanyProfile";
 
 // Formspree form that emails enquiries to info@kaybros.co.ke
 const FORM_ENDPOINT = "https://formspree.io/f/mrpppeae";
@@ -147,6 +148,7 @@ function App() {
             <Link to="/geotechnical-mining" onClick={closeMenu}>Geotechnical &amp; Mining</Link>
             <Link to="/projects" onClick={closeMenu}>Projects</Link>
             <Link to="/about" onClick={closeMenu}>About</Link>
+            <NavLink to="/company-profile" onClick={closeMenu}>Company Profile</NavLink>
             <Link to="/contact" className="nav-cta" onClick={closeMenu}>
               Start a project <span>↗</span>
             </Link>
@@ -161,6 +163,7 @@ function App() {
           <Route path="/geotechnical-mining" element={<GeotechnicalMining openModal={openModal} />} />
           <Route path="/projects" element={<Projects openModal={openModal} />} />
           <Route path="/about" element={<About openModal={openModal} />} />
+          <Route path="/company-profile" element={<CompanyProfile />} />
           <Route path="/contact" element={<Contact openModal={openModal} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
