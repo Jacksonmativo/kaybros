@@ -572,7 +572,7 @@ footer li a:hover {
   width: 72px;
   height: 72px;
   overflow: hidden;
-  border-radius: 50%;
+  border-radius: 14px;
   box-shadow: 0 5px 16px rgba(0, 0, 0, 0.22);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
