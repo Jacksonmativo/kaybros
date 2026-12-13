@@ -101,6 +101,21 @@ export default function Footer() {
         </div>
         <div className="footer-bottom"><span>© 2026 KAYBROS. All rights reserved.</span></div>
       </div>
+      <a
+        className="whatsapp-float"
+        href={contact.whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with KAYBROS on WhatsApp"
+      >
+        <Image
+          src="/logo/whatsapp.png"
+          alt=""
+          width={1536}
+          height={1024}
+          sizes="58px"
+        />
+      </a>
     </footer>
   )
 }

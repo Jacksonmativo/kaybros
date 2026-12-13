@@ -7,7 +7,7 @@ export const company = {
   heroText:
     "Kaybros Spacialmetric Ltd provides construction, civil engineering, geotechnical and mining services.",
   overview:
-    "Kaybros Spacialmetric Ltd provides construction, civil engineering, geotechnical and mining services. We also deliver research, government advisory, communications, community engagement, socio-economic impact assessment and training services for public institutions, development partners and private clients.",
+    "Established in 2017, Kaybros Spacialmetric Ltd provides construction, civil engineering, geotechnical and mining services. We also deliver research, government advisory, communications, community engagement, socio-economic impact assessment and training services for public institutions, development partners and private clients.",
   vision:
     "To be a trusted Kenyan partner for construction, ground development and consultancy, known for dependable delivery and sound technical decisions.",
   mission:
