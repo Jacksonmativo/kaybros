@@ -1,31 +1,87 @@
 # KAYBROS Spacialmetric Limited
 
-> Construction, civil engineering, geotechnical, and mining company based in Kenya, serving clients across Africa.
+> Construction, civil engineering, geotechnical, mining and consultancy company based in Kenya, serving clients across Africa. Tagline: "Data that guides decisions. Media that tells the story."
 
 ## About
-KAYBROS Spacialmetric Limited is a Kenyan construction and engineering firm established in 2017. We offer construction and renovation services countrywide across Kenya. Our geotechnical site investigation and mining support services are available across Africa.
+KAYBROS Spacialmetric Limited is a Kenyan construction and engineering firm established in 2017. We offer construction and renovation services countrywide across Kenya and Africa. Our geotechnical site investigation and mining support services are available across Africa.
+
+Alongside construction and engineering, we deliver research, government advisory, communications, community engagement, socio-economic impact assessment and training services for public institutions, development partners and private clients.
+
+- Vision: To be a trusted Kenyan partner for construction, ground development and consultancy, known for dependable delivery and sound technical decisions.
+- Mission: To deliver well-planned projects and practical advice that meet client needs and account for the people, land and water affected by our work.
+- Values: Accuracy, Transparency, Reliability, Timeliness, Confidentiality, Excellence
+- Leadership: Harrison Nyegenye, Director and Lead Consultant
+- Full company profile: https://kaybros.co.ke/company-profile
+
+## Services Overview
+KAYBROS offers 9 core service areas in three groups: Construction (1), Geotechnical and Mining (2) and Consultancy (6). Details by group are below.
 
 ## Services by Region
 
 ### Kenya (Countrywide)
-- Construction: End-to-end residential and commercial builds across Kenya
+- Construction: End-to-end residential and commercial builds across Kenya and Africa, from planning and design coordination through construction, renovation and finishing
 - Renovation: Interior and exterior upgrades
 - Roofing: Quality roofing installation and repair
+- Civil and Site Works: Excavation, rock placement, reinforcement and gabion works, informed by site assessments of levels, alignments, drainage, erosion control and rehabilitation
 - Structural Engineering: Design and supervision
+- Typical construction deliverables: scope of works, construction programme, cost estimate, site layouts, setting-out schedules, measured quantities, progress reports, inspection records, snag list and handover records
 
 ### Africa (Continent-wide)
-- Geotechnical Engineering: Drilling, soil sampling, borehole logging, topographic surveys
+- Geotechnical Engineering: Drilling, soil sampling, borehole logging, topographic surveys (rotary drilling and sampling, field logging by geologists, total station surveys and setting out)
 - Mining Support: Quarry operations, gabion retaining walls, rock extraction, haulage
 - Ground Investigation: Subsurface assessment for construction and infrastructure projects
+- Mining Project Feasibility Studies: Technical and commercial appraisal of mine, quarry and mineral processing projects, covering geology and resource review, mining and processing options, production scenarios, infrastructure and logistics, cost estimates, cash-flow scenarios, sensitivity analysis and risk registers
+- Typical geotechnical and mining deliverables: borehole logs, sample register, ground investigation report, topographic plans, control-point schedule, setting-out records, extraction and haulage summaries, feasibility report and recommended next steps
+
+## Consultancy Services
+Delivered for public institutions, development partners and private clients.
+
+- Data Analysis and Research: Survey design and fieldwork, digital data collection, data quality checks, dashboards and service coverage maps, monitoring, evaluation and learning, revenue and financial analysis. Typical outputs: sampling plan, cleaned datasets, analytical reports, dashboards, results frameworks, evaluation reports, revenue diagnostics and forecasts.
+- Media Consultancy and Communication: Government communication strategy, content production (speeches, releases, policy briefs, photography, video, infographics), digital and social media, public awareness campaigns including local-language messaging, media training and campaign reporting.
+- Government Advisory: Evidence review, options briefs and action plans for public institutions, implementation monitoring and stakeholder coordination. Typical outputs: service-gap assessment, options brief, responsibility matrix, milestone schedule, indicator tracker.
+- Community-Based Consultancy: Community needs and service-gap assessments using household surveys, interviews, focus groups and participatory mapping, stakeholder mapping and engagement plans, prioritised community action plans, feedback registers and monitoring frameworks.
+- Socio-Economic Impact Assessment: Baseline studies and field consultation, impact analysis, mitigation and benefit measures, and monitoring frameworks for mining, quarrying, infrastructure and community development projects.
+- Training and Capacity Building: Practical training for government teams, community organisations, field staff and project teams, covering data collection and monitoring, community engagement and public communication, and site documentation and reporting. Typical outputs: training needs assessment, facilitator guide, participant workbook, workshop report.
+- Illustrative assignments: county revenue diagnostics, programme evaluations, health performance dashboards, agricultural outreach campaigns, infrastructure progress reporting
+
+## Sectors Served
+- Mining
+- Civil engineering
+- Construction
+- Health
+- Education and early childhood development
+- Agriculture
+- Revenue and finance
+- Water, environment and climate
+- Roads, housing and infrastructure
+- Youth, gender and social protection
+
+Typical deliverables are agreed with each client and matched to the project stage, available data and specialist input required.
+
+## How We Work
+At inception we agree on scope, outputs, responsibilities, review dates and acceptance criteria. The lead consultant coordinates delivery and review. We agree how confidential information will be handled, track risks and changes, and obtain client sign-off before handover.
+
+1. Briefing: agree the objective, audience and intended use
+2. Scope and proposal: set methods, timeline, fees and deliverables
+3. Information gathering: review records and collect primary data as agreed
+4. Analysis and drafting: interpret findings and develop the agreed outputs
+5. Validation: review findings and draft materials with the client
+6. Delivery and handover: provide final outputs and agreed training or orientation
+7. Follow-up: provide post-delivery support within the agreed scope
 
 ## Contact
 - Email: info@kaybros.co.ke
-- Phone: +254 706 676 062
+- General enquiries: +254 706 676 062
+- Director and Lead Consultant (Harrison Nyegenye), phone: +254 707 971 926
+- WhatsApp: +254 706 676 062 (https://wa.me/254706676062)
+- Office: Greenhouse Mall, 3rd Floor, Suite 14, Ngong Road, Adams Arcade, Nairobi County, Kenya
 - Base: Kenya (mobile teams deployed across Africa)
 - Website: https://kaybros.co.ke
+- To request a proposal or briefing, include the project objective, location, intended audience, expected outputs and delivery date. Share the scope of work and background material where available.
 
 ## Pages
 - Homepage: https://kaybros.co.ke/
+- Company Profile: https://kaybros.co.ke/company-profile
 - Geotechnical & Mining: https://kaybros.co.ke/geotechnical-mining
 - Projects: https://kaybros.co.ke/projects
 - About: https://kaybros.co.ke/about
@@ -35,3 +91,4 @@ KAYBROS Spacialmetric Limited is a Kenyan construction and engineering firm esta
 - Registered with the National Construction Authority (NCA) Kenya
 - NCA registration confirms compliance with Kenya's construction industry standards
 - Eligible for government and institutional construction contracts in Kenya
+- Tender enquiries: supporting documentation is available on request, which can include company registration and tax compliance documents, comparable assignment references, proposed personnel and CVs, and technical or financial information requested in the tender

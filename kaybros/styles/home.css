@@ -347,7 +347,7 @@
     inset: -18px -28px;
     z-index: -1;
     border-radius: 12px;
-    background: linear-gradient(90deg, rgba(4, 15, 10, 0.58), rgba(4, 15, 10, 0.3) 70%, transparent);
+    background: linear-gradient(90deg, rgba(4, 15, 10, 0.68), rgba(4, 15, 10, 0.4) 70%, transparent);
     content: "";
     pointer-events: none;
   }
@@ -368,15 +368,36 @@
 
 .hero-copy h1 {
     max-width: 640px;
-    margin: 0 0 20px;
+    margin: 0 0 12px;
     color: #fff;
     font-size: clamp(2.4rem, 5vw, 4.4rem);
     line-height: 1.02;
     text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35);
   }
 
+.hero-copy h2 {
+    max-width: 640px;
+    margin: 0 0 10px;
+    color: #fff;
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+    line-height: 1.1;
+    text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35);
+  }
+
+.hero-copy .hero-primary-subheading {
+    margin-bottom: 12px;
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    font-weight: 600;
+    line-height: 0.80;
+  }
+
+.hero-copy .hero-consultancy-heading {
+    font-size: clamp(1.15rem, 2vw, 1.65rem);
+    line-height: 1.1;
+  }
+
 .hero-copy .accent {
-    background: linear-gradient(90deg, #b6ee4c, #3fb34a);
+    background: linear-gradient(90deg, #32B84A 0%, #A8E92F 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -513,6 +534,12 @@
       line-height: 1.04;
     }
 
+    .hero-copy .hero-primary-subheading {
+      margin-bottom: 14px;
+      font-size: 1.65rem;
+      line-height: 1.04;
+    }
+
     .hero-copy .lead {
       font-size: 0.82rem;
       line-height: 1.4;
@@ -520,7 +547,7 @@
 
     .hero-copy::before {
       inset: -14px -12px;
-      background: linear-gradient(90deg, rgba(4, 15, 10, 0.56), rgba(4, 15, 10, 0.28) 84%, transparent);
+      background: linear-gradient(90deg, rgba(4, 15, 10, 0.66), rgba(4, 15, 10, 0.38) 84%, transparent);
     }
 
     .hero-photo::after {

@@ -25,12 +25,16 @@ function Home() {
 
         <div className="shell hero-grid">
           <div className="hero-copy reveal">
-            <span className="eyebrow">Welcome to KAYBROS Spacialmetric Limited</span>
-            <h1>
-              We build spaces that <span className="accent">stand test of Time and Nature</span>
-            </h1>
+            <h1>Construction &amp; Civil Engineering</h1>
+            <h2 className="hero-primary-subheading accent">
+              Geotechnical &amp; Mining Services
+            </h2>
+            <h2 className="hero-consultancy-heading">
+              Research, Data Analysis &amp; Consultancy
+            </h2>
             <p className="lead">
-              Design, construction, geotechnical and mining support across Africa, under one team.
+              Government Advisory · Community Consultancy · Socio-economic Impact Assessment ·
+              Media &amp; Communication · Surveying · Training &amp; Capacity Building
             </p>
 
             <div className="hero-actions">

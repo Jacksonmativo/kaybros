@@ -26,7 +26,7 @@ export const company = {
 export const pillars = [
   {
     id: "construction",
-    name: "Construction",
+    name: "Construction and civil engineering",
     icon: "building",
     serviceIds: ["construction"],
   },
@@ -531,8 +531,8 @@ export const contact = {
   role: "Director and Lead Consultant",
   phoneDisplay: "+254 707 971 926",
   phoneHref: "tel:+254707971926",
-  whatsappHref: "https://wa.me/254707971926",
-  emails: ["munyaoevans@gmail.com", "info@kaybros.co.ke"],
+  whatsappHref: "https://wa.me/254706676062",
+  emails: ["info@kaybros.co.ke"],
   generalPhoneDisplay: "+254 706 676 062",
   generalPhoneHref: "tel:+254706676062",
   office: [

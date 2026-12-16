@@ -173,7 +173,9 @@ export default function CompanyProfile() {
   const [ready, setReady] = useState(false);
 
   const orderedIds = pillars.flatMap((p) => p.serviceIds);
-  const [activeId, setActiveId] = useState(orderedIds[0]);
+  // Set default to 'data' if present, else fallback to first
+  const defaultId = orderedIds.includes("data") ? "data" : orderedIds[0];
+  const [activeId, setActiveId] = useState(defaultId);
 
   const active = services.find((s) => s.id === activeId);
   const activePillar = pillars.find((p) => p.serviceIds.includes(activeId));
@@ -182,6 +184,16 @@ export default function CompanyProfile() {
   // Page title
   useEffect(() => {
     document.title = "Company Profile | KAYBROS Spacialmetric Limited";
+  }, []);
+
+  useEffect(() => {
+    const requestedServiceId = window.location.hash.slice(1);
+    if (services.some((service) => service.id === requestedServiceId)) {
+      setActiveId(requestedServiceId);
+    }
+
+    const frame = window.requestAnimationFrame(() => scrollToId("kp-panel"));
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   // Fade-up on scroll (below-the-fold sections only)

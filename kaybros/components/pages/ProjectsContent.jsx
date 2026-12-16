@@ -354,7 +354,6 @@ function Projects() {
             <p className="project-fan-hint">Scroll or click a card to explore</p>
           </div>
           <div className="projects-note reveal">
-            <p>Real estate, geotechnical &amp; mining projects, delivered with care.</p>
             <Link className="button outline" href="/contact">
               Discuss your brief <span>↗</span>
             </Link>

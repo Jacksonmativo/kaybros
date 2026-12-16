@@ -25,31 +25,6 @@ function About() {
         </div>
       </section>
 
-      <section className="mission-vision-section">
-        <div className="shell">
-          <div className="mission-vision-grid">
-            <article className="mission-vision-item reveal">
-              <span className="mission-vision-label">Our mission</span>
-              <h3>Deliver dependable work that lasts.</h3>
-              <p>
-                We bring construction, civil engineering, geotechnical and mining
-                expertise together to deliver safe, well-planned projects with care
-                for clients, communities and the land.
-              </p>
-            </article>
-
-            <article className="mission-vision-item reveal">
-              <span className="mission-vision-label">Our vision</span>
-              <h3>Shape stronger places for the future.</h3>
-              <p>
-                We aim to be a trusted Kenyan partner for building and ground
-                development, known for thoughtful decisions, quality delivery and
-                lasting value in every project.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
 
       <section className="about-band" id="about">
         <div className="shell about-grid">

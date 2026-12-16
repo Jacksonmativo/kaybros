@@ -71,7 +71,7 @@ export default function Footer() {
                 <p className="footer-title">Office</p>
                 <address className="footer-office-address">
                   {contact.office.map((line) => (
-                    <span key={line}>{line}</span>
+                    <div key={line}>{line}</div>
                   ))}
                 </address>
                 <ul className="footer-social-links">
