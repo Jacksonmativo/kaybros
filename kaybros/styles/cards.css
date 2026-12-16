@@ -3,19 +3,9 @@
   overflow: hidden;
 
   background: #ffffff;
+  border-radius: 12px;
 
   min-height: 460px;
-
-  clip-path: polygon(
-    7% 0,
-    93% 0,
-    100% 8%,
-    100% 92%,
-    93% 100%,
-    7% 100%,
-    0 92%,
-    0 8%
-  );
 
   transition:
     transform 0.35s ease,
@@ -32,6 +22,7 @@
 .service-image {
   height: 240px;
   overflow: hidden;
+  border-radius: 12px 12px 0 0;
 }
 
 .service-image img {
